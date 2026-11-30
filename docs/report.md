@@ -1,5 +1,5 @@
 # NS Arts Funding – Opportunities Report
-_Generated: November 23, 2026_
+_Generated: November 30, 2026_
 
 
 ## Grants
@@ -12,7 +12,7 @@ _Generated: November 23, 2026_
 
 ### [Arts Nova Scotia – Grants to Individuals](https://artsns.ca/programs/grants-individuals)
 - **Tags:** grant, provincial, ns, individual
-- **Deadlines found:** check page
+- **Deadlines found:** April 15, 2027
 - **Relevance score:** 3
 - Grants to Individuals | Arts Nova Scotia Skip to main content instagram facebook instagram facebook Menu Grants to Individuals Application deadline(s): May 15 / November 15 On this page Show contents Responsible Staff Member Image Program contact Enrique Ferreol (he/him/they), Senior Program Officer (902) 219-4669 | Enrique.Ferreol@novascotia.ca Im…
 
@@ -22,6 +22,12 @@ _Generated: November 23, 2026_
 - **Relevance score:** 3
 - Programs | Arts Nova Scotia Skip to main content instagram facebook instagram facebook Menu Programs On this page Show contents As the provincial funding agency that provides support to professional artists, arts organizations, arts education programs, and several important arts awards and prizes, Arts Nova Scotia offers a wide variety of investmen…
 
+### [NS Funding – Arts, Culture & Heritage](https://www.nsfunding.ca/category/arts-culture-and-heritage/)
+- **Tags:** grant, provincial, ns, overview
+- **Deadlines found:** December 8, 2026, February 27, 2027, January 31, 2027, January 8, 2027, July 15, 2026, March 31, 2027, May 15, 2027, October 1, 2026, September 1, 2026, September 2, 2026, September 21, 2026
+- **Relevance score:** 2
+- Arts, culture and heritage – Nova Scotia Funding Portal Home Categories Agriculture and farming Arts, culture and heritage Education, science and research Emergency services and public safety Employment, training Environment, water and climate change Health and human services Housing, retrofits and new construction Parks and recreation Planning and…
+
 ### [Canada Council for the Arts – Deadlines](https://canadacouncil.ca/funding/grants/deadlines)
 - **Tags:** grant, federal, canada, deadlines
 - **Deadlines found:** 10 November 2027, 13 January 2027, 13 October 2027, 14 April 2027, 14 October 2026, 15 September 2027, 16 June 2027, 17 February 2027, 2 September 2026, 20 May 2026, 21 April 2027, 21 July 2027, 21 October 2026, 22 July 2026, 24 November 2027, 25 November 2026, 26 May 2027, 27 October 2027, 3 February 2027, 3 November 2027, 4 November 2026, 4 November 2027, 5 May 2027, 6 October 2027, 7 April 2027, 7 October 2026, 9 June 2027, November 12, 2026
@@ -30,7 +36,7 @@ _Generated: November 23, 2026_
 
 ### [Visual Arts Nova Scotia – Funding Resources](https://visualarts.ns.ca/resource-funding/)
 - **Tags:** grant, provincial, ns, visual-art
-- **Deadlines found:** August 26, 2026, July 24, 2026, June 30, 2026, November 12, 2026, September 16, 2026
+- **Deadlines found:** November 12, 2026, November 24, 2026, November 26, 2026, September 16, 2026
 - **Relevance score:** 1
 - Funding Resource - Visual Arts Nova Scotia About VANS News Staff & Contact Board & Volunteers Programs Mentorship Workshops PAINTS Visual Arts News VANS in Residence Corridor Gallery Peer Application Review Artist Emergency Fund Artists in Mind Past Programs Members Join/Renew Gallery & Group Members Resources Newsletter Opportunities My Account Ar…
 
@@ -58,30 +64,24 @@ _Generated: November 23, 2026_
 - **Relevance score:** 0
 - Could not fetch page.…
 
-### [NS Funding – Arts, Culture & Heritage](https://www.nsfunding.ca/category/arts-culture-and-heritage/)
-- **Tags:** grant, provincial, ns, overview
-- **Deadlines found:** check page
-- **Relevance score:** 0
-- Could not fetch page.…
-
 
 ## Residencies
 
 ### [Artist Communities Alliance – Open Calls](https://artistcommunities.org/directory/open-calls)
 - **Tags:** residency, international, directory
-- **Deadlines found:** April 1, 2027, April 30, 2027, December 1, 2026, December 10, 2026, December 11, 2026, December 13, 2026, December 14, 2026, December 15, 2026, December 16, 2026, December 2, 2026, December 20, 2026, December 29, 2026, December 30, 2026, December 31, 2026, December 4, 2026, December 6, 2026, December 9, 2026, February 15, 2027, February 17, 2027, February 25, 2027, February 28, 2027, February 5, 2027, January 12, 2027, January 15, 2027, January 17, 2027, January 2, 2027, January 20, 2027, January 31, 2027, January 5, 2027, January 6, 2027, January 7, 2027, January 8, 2027, June 15, 2027, March 1, 2027, March 14, 2027, March 2, 2027, March 3, 2027, March 31, 2027, May 11, 2027, May 15, 2027, May 31, 2027, May 9, 2027, November 23, 2026, November 24, 2026, November 25, 2026, November 26, 2026, November 27, 2026, November 28, 2026, November 29, 2026, November 30, 2026
+- **Deadlines found:** April 1, 2027, April 30, 2027, December 1, 2026, December 10, 2026, December 11, 2026, December 13, 2026, December 14, 2026, December 15, 2026, December 16, 2026, December 2, 2026, December 20, 2026, December 22, 2026, December 29, 2026, December 30, 2026, December 31, 2026, December 4, 2026, December 6, 2026, December 9, 2026, February 10, 2027, February 15, 2027, February 17, 2027, February 25, 2027, February 28, 2027, February 5, 2027, January 12, 2027, January 15, 2027, January 17, 2027, January 2, 2027, January 20, 2027, January 31, 2027, January 4, 2027, January 5, 2027, January 6, 2027, January 7, 2027, January 8, 2027, June 15, 2027, March 1, 2027, March 14, 2027, March 2, 2027, March 3, 2027, March 31, 2027, May 11, 2027, May 15, 2027, May 31, 2027, May 9, 2027, November 29, 2026, November 30, 2026
 - **Relevance score:** 8
 - Open Calls | Artist Communities Alliance Skip to main content Menu Search Search Search Open Call Name Residency Program Name Organization Name Country Afghanistan Åland Islands Albania Algeria American Samoa Andorra Angola Anguilla Antarctica Antigua & Barbuda Argentina Armenia Aruba Ascension Island Australia Austria Azerbaijan Bahamas Bahrain Ba…
 
 ### [Studio H Canada – Artist Residency](https://studiohcanadaresidency.ca/)
 - **Tags:** residency, canada, all-media
-- **Deadlines found:** March 6, 2027, November 14, 2026, November 23, 2026, October 24, 2026, October 25, 2026
+- **Deadlines found:** November 14, 2026, November 23, 2026, November 24, 2026, October 24, 2026, October 25, 2026
 - **Relevance score:** 4
 - join us on this journey - Studio H Canada International Artist Residencies Skip to content Studio H Canada International Artist Residencies Artist-led. Artist-centred. Studio H Canada International Artist Residency is hosted by multimedia visual artist Heidi Bergstrom. Heidi (she/her) is Red River Métis citizen with a settler background of mixed Eu…
 
 ### [Banff Centre – Programs](https://www.banffcentre.ca/programs)
 - **Tags:** residency, national, digital-media, XR
-- **Deadlines found:** April 05, 2027, April 16, 2027, April 19, 2027, December 06, 2027, December 08, 2026, December 09, 2026, December 17, 2027, February 21, 2027, February 26, 2027, January 05, 2027, January 06, 2027, January 12, 2027, January 13, 2027, January 24, 2027, January 29, 2027, June 05, 2027, June 12, 2027, June 18, 2027, June 20, 2027, March 14, 2027, March 19, 2027, May 08, 2027, May 10, 2027, May 21, 2027, May 22, 2027, May 25, 2027, May 31, 2027, November 23, 2026, November 25, 2026
+- **Deadlines found:** April 05, 2027, April 16, 2027, December 06, 2027, December 08, 2026, December 09, 2026, December 17, 2027, February 21, 2027, February 25, 2027, February 26, 2027, February 28, 2027, January 05, 2027, January 06, 2027, January 12, 2027, January 13, 2027, January 24, 2027, January 29, 2027, July 05, 2027, July 17, 2027, July 31, 2027, June 12, 2027, June 18, 2027, June 20, 2027, March 14, 2027, March 19, 2027, May 10, 2027, May 21, 2027, May 31, 2027
 - **Relevance score:** 3
 - Programs | Banff Centre Skip to main content Programs Show me Current Programs Past Programs of all disciplines Cultural Leadership Dance Independent Studios Music Professional Training Programs Indigenous Arts Indigenous Leadership Interdisciplinary Leadership Leighton Artists Studios Literary Arts Digital Arts Mountain Culture Opera Playwrights T…
 
@@ -104,7 +104,7 @@ _Generated: November 23, 2026_
 - **Tags:** open-call, exhibition, international, digital-art
 - **Deadlines found:** check page
 - **Relevance score:** 1
-- Opportunities Portal Skip to Content Discover hundreds of creative opportunities. View all opportunities. Filters New Opportunities See all 118 Exhibition Spokane Watercolor Society 2027 National Juried Show Spokane, Washington Application fee: $45 Fairs/Festivals Downtown Aspen Art Festival (Aspen, CO) 24th Annual July 2027 Howard Alan Events Down…
+- Opportunities Portal Skip to Content Discover hundreds of creative opportunities. View all opportunities. Filters New Opportunities See all 101 Commissions Water Treatment Plant Wall Mural Tamarac, Florida Application fee: $0 Fairs/Festivals Edmonds Arts Festival 2027 Edmonds, Washington Application fee: $35 Commissions Call for Artist Qualificatio…
 
 ### [Khyber Centre for the Arts – Halifax](https://khyberarts.ca/)
 - **Tags:** open-call, gallery, halifax, ns
