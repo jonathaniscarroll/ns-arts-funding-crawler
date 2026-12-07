@@ -1,5 +1,5 @@
 # NS Arts Funding – Opportunities Report
-_Generated: November 30, 2026_
+_Generated: December 07, 2026_
 
 
 ## Grants
@@ -24,7 +24,7 @@ _Generated: November 30, 2026_
 
 ### [NS Funding – Arts, Culture & Heritage](https://www.nsfunding.ca/category/arts-culture-and-heritage/)
 - **Tags:** grant, provincial, ns, overview
-- **Deadlines found:** December 8, 2026, February 27, 2027, January 31, 2027, January 8, 2027, July 15, 2026, March 31, 2027, May 15, 2027, October 1, 2026, September 1, 2026, September 2, 2026, September 21, 2026
+- **Deadlines found:** December 8, 2026, February 14, 2027, February 27, 2027, January 15, 2027, January 31, 2027, January 8, 2027, March 31, 2027, May 15, 2027, October 1, 2026, September 1, 2026, September 21, 2026
 - **Relevance score:** 2
 - Arts, culture and heritage – Nova Scotia Funding Portal Home Categories Agriculture and farming Arts, culture and heritage Education, science and research Emergency services and public safety Employment, training Environment, water and climate change Health and human services Housing, retrofits and new construction Parks and recreation Planning and…
 
@@ -69,7 +69,7 @@ _Generated: November 30, 2026_
 
 ### [Artist Communities Alliance – Open Calls](https://artistcommunities.org/directory/open-calls)
 - **Tags:** residency, international, directory
-- **Deadlines found:** April 1, 2027, April 30, 2027, December 1, 2026, December 10, 2026, December 11, 2026, December 13, 2026, December 14, 2026, December 15, 2026, December 16, 2026, December 2, 2026, December 20, 2026, December 22, 2026, December 29, 2026, December 30, 2026, December 31, 2026, December 4, 2026, December 6, 2026, December 9, 2026, February 10, 2027, February 15, 2027, February 17, 2027, February 25, 2027, February 28, 2027, February 5, 2027, January 12, 2027, January 15, 2027, January 17, 2027, January 2, 2027, January 20, 2027, January 31, 2027, January 4, 2027, January 5, 2027, January 6, 2027, January 7, 2027, January 8, 2027, June 15, 2027, March 1, 2027, March 14, 2027, March 2, 2027, March 3, 2027, March 31, 2027, May 11, 2027, May 15, 2027, May 31, 2027, May 9, 2027, November 29, 2026, November 30, 2026
+- **Deadlines found:** April 1, 2027, April 30, 2027, December 10, 2026, December 11, 2026, December 12, 2026, December 13, 2026, December 14, 2026, December 15, 2026, December 16, 2026, December 19, 2026, December 20, 2026, December 22, 2026, December 29, 2026, December 30, 2026, December 31, 2026, December 6, 2026, December 9, 2026, February 10, 2027, February 12, 2027, February 15, 2027, February 16, 2027, February 17, 2027, February 22, 2027, February 25, 2027, February 28, 2027, February 5, 2027, January 12, 2027, January 15, 2027, January 17, 2027, January 2, 2027, January 20, 2027, January 31, 2027, January 4, 2027, January 5, 2027, January 6, 2027, January 7, 2027, January 8, 2027, June 15, 2027, March 1, 2027, March 14, 2027, March 2, 2027, March 3, 2027, March 31, 2027, May 11, 2027, May 15, 2027, May 31, 2027, May 9, 2027
 - **Relevance score:** 8
 - Open Calls | Artist Communities Alliance Skip to main content Menu Search Search Search Open Call Name Residency Program Name Organization Name Country Afghanistan Åland Islands Albania Algeria American Samoa Andorra Angola Anguilla Antarctica Antigua & Barbuda Argentina Armenia Aruba Ascension Island Australia Austria Azerbaijan Bahamas Bahrain Ba…
 
@@ -81,7 +81,7 @@ _Generated: November 30, 2026_
 
 ### [Banff Centre – Programs](https://www.banffcentre.ca/programs)
 - **Tags:** residency, national, digital-media, XR
-- **Deadlines found:** April 05, 2027, April 16, 2027, December 06, 2027, December 08, 2026, December 09, 2026, December 17, 2027, February 21, 2027, February 25, 2027, February 26, 2027, February 28, 2027, January 05, 2027, January 06, 2027, January 12, 2027, January 13, 2027, January 24, 2027, January 29, 2027, July 05, 2027, July 17, 2027, July 31, 2027, June 12, 2027, June 18, 2027, June 20, 2027, March 14, 2027, March 19, 2027, May 10, 2027, May 21, 2027, May 31, 2027
+- **Deadlines found:** April 05, 2027, April 16, 2027, December 06, 2027, December 08, 2026, December 09, 2026, December 16, 2026, December 17, 2027, February 21, 2027, February 25, 2027, February 26, 2027, February 28, 2027, January 05, 2027, January 06, 2027, January 12, 2027, January 13, 2027, January 24, 2027, January 29, 2027, July 05, 2027, July 31, 2027, June 12, 2027, June 18, 2027, June 20, 2027, March 14, 2027, March 19, 2027, May 07, 2027, May 10, 2027, May 21, 2027, May 31, 2027
 - **Relevance score:** 3
 - Programs | Banff Centre Skip to main content Programs Show me Current Programs Past Programs of all disciplines Cultural Leadership Dance Independent Studios Music Professional Training Programs Indigenous Arts Indigenous Leadership Interdisciplinary Leadership Leighton Artists Studios Literary Arts Digital Arts Mountain Culture Opera Playwrights T…
 
@@ -104,7 +104,7 @@ _Generated: November 30, 2026_
 - **Tags:** open-call, exhibition, international, digital-art
 - **Deadlines found:** check page
 - **Relevance score:** 1
-- Opportunities Portal Skip to Content Discover hundreds of creative opportunities. View all opportunities. Filters New Opportunities See all 101 Commissions Water Treatment Plant Wall Mural Tamarac, Florida Application fee: $0 Fairs/Festivals Edmonds Arts Festival 2027 Edmonds, Washington Application fee: $35 Commissions Call for Artist Qualificatio…
+- Opportunities Portal Skip to Content Discover hundreds of creative opportunities. View all opportunities. Filters New Opportunities See all 130 Fairs/Festivals Iowa Arts Festival 2027 Iowa City, Iowa Application fee: $35 Fairs/Festivals Bayfront Blues and Fine Arts Festival 2027 Galveston , Texas Application fee: $0 / $15 Fairs/Festivals North Texa…
 
 ### [Khyber Centre for the Arts – Halifax](https://khyberarts.ca/)
 - **Tags:** open-call, gallery, halifax, ns
